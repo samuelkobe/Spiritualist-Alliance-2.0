@@ -1,0 +1,16 @@
+{
+  "name": "acf/service-groups-loop",
+  "title": "Service Groups",
+  "description": "Displays all Service Group taxonomy terms as cards with image, description, and a Learn More button.",
+  "category": "formatting",
+  "icon": "category",
+  "keywords": ["services", "groups", "cards"],
+  "style": ["file:./service-groups-loop.css"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "service-groups-loop.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

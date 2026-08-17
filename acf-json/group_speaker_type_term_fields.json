@@ -1,0 +1,49 @@
+{
+    "key": "group_speaker_type_term_fields",
+    "title": "Speaker Type Term Fields",
+    "fields": [
+        {
+            "key": "field_speaker_type_show_on_archive",
+            "label": "Visible on Ministers & Speakers Page",
+            "name": "show_on_archive",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "When off, this group will not appear on the Ministers & Speakers archive page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "taxonomy",
+                "operator": "==",
+                "value": "speaker-type"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Visibility toggle for each Speaker Type group on the Ministers & Speakers archive page.",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1749772800
+}

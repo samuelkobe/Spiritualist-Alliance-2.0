@@ -1,0 +1,33 @@
+/* ==========================================================================
+   Editor-only styles
+   Loaded in the block editor only, not on the front end.
+   ========================================================================== */
+
+/**
+ * Disable link/button clicks inside all custom ACF block previews.
+ * The [data-type^="acf/"] selector matches every block whose type starts
+ * with "acf/" — so this covers upcoming-events-loop, associated-products,
+ * event-details, and any future custom blocks automatically.
+ */
+.wp-block[data-type^="acf/"] a,
+.wp-block[data-type^="acf/"] button {
+	pointer-events: none !important;
+	cursor: default !important;
+}
+
+/**
+ * Block CSS convention — editor/frontend parity.
+ *
+ * Blocksy scopes its editor typography under .editor-styles-wrapper, giving
+ * rules like `.editor-styles-wrapper h3` a specificity of (0,1,1). A plain
+ * class selector like `.my-card__title` is only (0,1,0) and loses.
+ *
+ * Fix: always scope block CSS under the block's root element class so
+ * selectors reach (0,2,0) and win in both editor and frontend.
+ *
+ * Convention for every block in this theme:
+ *   .block-root-class .block-element-class { ... }
+ *   e.g. .upcoming-events-loop .upcoming-event-card__title { ... }
+ *
+ * No per-block overrides needed here — just follow the scoping convention.
+ */

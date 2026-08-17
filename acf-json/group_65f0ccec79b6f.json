@@ -1,0 +1,258 @@
+{
+    "key": "group_65f0ccec79b6f",
+    "title": "Person's Details",
+    "fields": [
+        {
+            "key": "field_65f0feea4d258",
+            "label": "Speaker Type",
+            "name": "acf_speaker_type",
+            "aria-label": "",
+            "type": "taxonomy",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "taxonomy": "speaker-type",
+            "add_term": 0,
+            "save_terms": 1,
+            "load_terms": 0,
+            "return_format": "id",
+            "field_type": "multi_select",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "bidirectional": 0,
+            "multiple": 0,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_6a30943ba2fdc",
+            "label": "Prefix\/Suffix?",
+            "name": "prefixsuffix_toggle",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "off": "Off",
+                "pre": "Prefix Only",
+                "suf": "Suffix Only",
+                "both": "Both"
+            },
+            "default_value": "off",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_person_name_prefix",
+            "label": "Name Prefix",
+            "name": "name_prefix",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Honorific shown before the name, e.g. Rev., Dr., Pastor",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6a30943ba2fdc",
+                        "operator": "==",
+                        "value": "pre"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_6a30943ba2fdc",
+                        "operator": "==",
+                        "value": "both"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "e.g. Rev., Dr.",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_person_name_suffix",
+            "label": "Name Suffix",
+            "name": "name_suffix",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Post-nominal letters shown after the name, e.g. B.Sc., RMT",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6a30943ba2fdc",
+                        "operator": "==",
+                        "value": "suf"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_6a30943ba2fdc",
+                        "operator": "==",
+                        "value": "both"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "e.g. B.Sc., RMT",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_person_show_in_loop",
+            "label": "Show in People Loop",
+            "name": "show_in_loop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "When off, this person will not appear in any People Loop block on the site. Use for legacy or inactive people you want to keep on record.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden"
+        },
+        {
+            "key": "field_person_is_head_minister",
+            "label": "Minister of the Church",
+            "name": "is_head_minister",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Only applies to ministers. When on, this person's role label displays as “Minister of the Church” everywhere on the site.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
+        },
+        {
+            "key": "field_person_display_order",
+            "label": "Display Order",
+            "name": "display_order",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Optional. Lower numbers appear first in the People Loop. Leave blank to fall back to alphabetical. The Minister of the Church always appears first regardless of this value.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 0,
+            "min": "",
+            "max": "",
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_65f0cd27f6b4e",
+            "label": "Email",
+            "name": "email",
+            "aria-label": "",
+            "type": "email",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "mailto:",
+            "append": ""
+        },
+        {
+            "key": "field_65f0cd36f6b4f",
+            "label": "Phone Number",
+            "name": "phone",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Expected format: 123-456-7890",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 12,
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "person"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "side",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1781568814
+}

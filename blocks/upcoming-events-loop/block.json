@@ -1,0 +1,16 @@
+{
+  "name": "acf/upcoming-events-loop",
+  "title": "Upcoming Events Loop",
+  "description": "Displays a configurable grid of upcoming events. Control the count and optional 'See All' button via block settings.",
+  "category": "formatting",
+  "icon": "calendar",
+  "keywords": ["events", "upcoming", "loop", "grid"],
+  "style": ["file:./upcoming-events-loop.css"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "upcoming-events-loop.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

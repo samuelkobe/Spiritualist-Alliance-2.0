@@ -1,0 +1,16 @@
+{
+  "name": "acf/people-loop",
+  "title": "People Loop",
+  "description": "Displays a grid of people (person CPT) with photo, name, role, and a link to their profile.",
+  "category": "formatting",
+  "icon": "groups",
+  "keywords": ["people", "person", "ministers", "team", "cards"],
+  "style": ["file:./people-loop.css"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "people-loop.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

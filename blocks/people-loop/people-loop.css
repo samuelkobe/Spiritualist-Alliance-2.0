@@ -1,0 +1,171 @@
+/* ==========================================================================
+   People Loop Block
+   All selectors scoped under .people-loop (specificity convention:
+   0,2,0 beats Blocksy's .editor-styles-wrapper element rules at 0,1,1).
+   ========================================================================== */
+
+.people-loop {
+  width: 100%;
+  padding-block: 3rem;
+}
+
+/* Optional heading + intro */
+.people-loop .people-loop__heading {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.people-loop .people-loop__content {
+  margin-bottom: 1.5rem;
+}
+
+.people-loop .people-loop__content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Grid — 4 columns, responsive */
+.people-loop .people-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 1024px) {
+  .people-loop .people-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .people-loop .people-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .people-loop .people-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card */
+.people-loop .person-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.people-loop .person-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Photo */
+.people-loop .person-card__image {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+}
+
+.people-loop .person-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.people-loop .person-card:hover .person-card__image img {
+  transform: scale(1.03);
+}
+
+/* Body */
+.people-loop .person-card__body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+/* Role label */
+.people-loop .person-card__role {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--theme-palette-color-2, #a27ecb);
+}
+
+/* Name */
+.people-loop .person-card__name {
+  margin: 0;
+  line-height: 1.3;
+  color: var(--theme-palette-color-3, #3c2342);
+}
+
+.people-loop .person-card__name a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.people-loop .person-card:hover .person-card__name a {
+  color: var(--theme-palette-color-4, #24112b);
+}
+
+/* View profile link */
+.people-loop .person-card__link {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--theme-palette-color-1, #c7a2f0);
+  text-decoration: none;
+}
+
+.people-loop .person-card__link:hover {
+  color: var(--theme-palette-color-2, #a27ecb);
+}
+
+/* Footer / See All button */
+.people-loop .people-loop__footer {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.people-loop .people-loop__btn {
+  display: inline-block;
+  padding: 0.625rem 1.5rem;
+  border: 2px solid var(--theme-palette-color-1, #c7a2f0);
+  border-radius: 4px;
+  color: var(--theme-palette-color-1, #c7a2f0);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.people-loop .people-loop__btn:hover {
+  background-color: var(--theme-palette-color-1, #c7a2f0);
+  color: #fff;
+}
+
+/* Empty state */
+.people-loop .people-loop__empty {
+  text-align: center;
+  color: #888;
+  padding: 2rem 0;
+}

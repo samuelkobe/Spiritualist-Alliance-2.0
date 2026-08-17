@@ -1,0 +1,86 @@
+/*
+Theme Name:   Spiritualist Alliance 2.0
+Description:  Blocksy child theme for Spiritualist Alliance
+Author:       Web Ok Solutions Inc.
+Template:     blocksy
+Version:      1.0.0
+Text Domain:  spiritualist-alliance
+*/
+
+/* ==========================================================================
+   Service Archive — Group headings
+   ========================================================================== */
+
+.sa-service-group-heading {
+  margin-top: 4.5rem;
+  margin-bottom: 1rem;
+}
+
+.sa-service-group-heading:first-of-type {
+  margin-top: 2rem;
+}
+
+/* ==========================================================================
+   Person Archive — Group headings
+   ========================================================================== */
+
+.sa-people-group-heading {
+  margin-top: 4.5rem;
+  margin-bottom: 1rem;
+}
+
+.sa-people-group-heading:first-of-type {
+  margin-top: 2rem;
+}
+
+/* ==========================================================================
+   Single Person page
+   ========================================================================== */
+
+/* Remove Blocksy's bundled 50px padding-bottom on the featured image (from featured-image.min.css) */
+@media (min-width: 1000px) {
+  .single-person .ct-featured-image {
+    padding-bottom: 24px;
+  }
+}
+
+/* Extra breathing room above the name/title */
+.single-person .entry-title,
+.single-person h1.page-title {
+  margin-top: 0rem;
+}
+
+/* Speaker type label — sits between name and content */
+.sa-person-role-header {
+  margin: 0 0 1.25rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--theme-palette-color-2, #a27ecb);
+}
+
+/* Hide Blocksy's default adjacent-post navigation on person singles.
+   Our custom .sa-person-navigation (appended by the_content filter) is used instead. */
+.single-person .post-navigation:not(.sa-person-navigation) {
+  display: none;
+}
+
+/* Custom person navigation — inherits most Blocksy .post-navigation styles;
+   these rules only add what Blocksy's sheet doesn't cover. */
+.sa-person-navigation {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+}
+
+/* Amelia dialog — ensure the header X button is above the dialog body */
+.am-dialog-popup .el-dialog__header {
+  position: relative;
+  z-index: 1;
+}
+
+/* Amelia event side cards — wider left accent bar */
+.amelia-v2-booking #amelia-container .am-ecs__side-card {
+  box-shadow: 8px 0 0 0 var(--am-c-evt) inset, 0 2px 2px -1px var(--am-c-ecal-card-border), 0 0 11px 0 var(--am-c-ecal-card-border-op10) !important;
+}

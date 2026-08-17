@@ -1,0 +1,16 @@
+{
+  "name": "acf/associated-products",
+  "title": "Event Associated Products",
+  "description": "A block for Events' Associated Products. With multiple options (so you can have memeber and non-member pricing.",
+  "style": ["file:./associated-products.css"],
+  "category": "formatting",
+  "icon": "align-wide",
+  "keywords": ["associated products", "associated", "layout", "webok"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "associated-products.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}
